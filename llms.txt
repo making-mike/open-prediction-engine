@@ -1,0 +1,32 @@
+# Open Predictors | Open Prediction Engine (OPE)
+
+> Set up a local forecast question, evidence requirements, a baseline and a scoring rule. These links cover the public engine snapshot from 7 July 2026. A setup preview contains no prediction. This snapshot offers no hosted forecast endpoint.
+
+The stockout example and the 266 repository checks passed locally with Python 3.12.14. The release check stopped at Ruff 0.17.3 with 13 findings. A separate mypy 1.20.2 run reported 53 errors. Both static checks produced the same findings on the unmodified snapshot.
+
+## Inspect the engine
+
+- [Machine-readable capabilities](https://raw.githubusercontent.com/making-mike/open-prediction-engine/4b3921934b0556182c53394f1a8e61137e71f65e/ope.capabilities.json) — supported tasks, command names and limits.
+- [Agent quickstart](https://raw.githubusercontent.com/making-mike/open-prediction-engine/4b3921934b0556182c53394f1a8e61137e71f65e/AGENT_QUICKSTART.md) — when the local workflow fits.
+- [Setup guide](https://raw.githubusercontent.com/making-mike/open-prediction-engine/4b3921934b0556182c53394f1a8e61137e71f65e/spec/setup-engine.md) — turn a goal into a plan.
+- [Stockout example input](https://raw.githubusercontent.com/making-mike/open-prediction-engine/4b3921934b0556182c53394f1a8e61137e71f65e/spec/fixtures/setup-engine-requests/accepted-stockout-risk-request.json) — a warehouse decision using example source references.
+
+## Check the example
+
+From the repository root with Python 3.12 or later, preview the example without supplying credentials or private data.
+
+```sh
+python3 scripts/ope.py setup-engine --request spec/fixtures/setup-engine-requests/accepted-stockout-risk-request.json --view forecast-card-preview
+```
+
+Check that `forecastCardPreview.forecastArtifactCreated` and `forecastCardPreview.probabilityAvailable` are both `false`. A status of `ready_for_source_intake` describes the request. It says nothing about forecast accuracy.
+
+## Evaluate evidence
+
+- [Benchmark rules](https://raw.githubusercontent.com/making-mike/open-prediction-engine/4b3921934b0556182c53394f1a8e61137e71f65e/spec/benchmarking.md) — distinguish information available at the cutoff from later evidence.
+- [Scoring rules](https://raw.githubusercontent.com/making-mike/open-prediction-engine/4b3921934b0556182c53394f1a8e61137e71f65e/spec/scoring.md) — compare forecasts with resolved outcomes.
+- [Open Predictors worksheet](https://raw.githubusercontent.com/making-mike/Open-Prediction-Protocol/main/docs/forecast-evaluation.md) — compare errors, changes in decisions and fees. A separate consumer method for binary events.
+
+## Request a forecast elsewhere
+
+- [Open Prediction Protocol (OPP)](https://raw.githubusercontent.com/making-mike/Open-Prediction-Protocol/main/llms.txt) — find the separate HTTP protocol, JSON schemas and a local provider with a fixed response. OPE setup does not call that provider.
