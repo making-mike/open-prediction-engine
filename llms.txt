@@ -4,6 +4,11 @@
 
 The stockout example and the 266 repository checks passed locally with Python 3.12.14. The release check stopped at Ruff 0.17.3 with 13 findings. A separate mypy 1.20.2 run reported 53 errors. Both static checks produced the same findings on the unmodified snapshot.
 
+## Check reuse rights
+
+- [OPE licensing notice](https://raw.githubusercontent.com/making-mike/open-prediction-engine/master/LICENSE) — this public snapshot carries no open source license. Check your permission before copying or running the code.
+- [Open Prediction Protocol license](https://github.com/making-mike/Open-Prediction-Protocol#license) — Apache-2.0 covers that separate protocol, SDK and generator.
+
 ## Inspect the engine
 
 - [Machine-readable capabilities](https://raw.githubusercontent.com/making-mike/open-prediction-engine/4b3921934b0556182c53394f1a8e61137e71f65e/ope.capabilities.json) — supported tasks, command names and limits.
@@ -13,7 +18,7 @@ The stockout example and the 266 repository checks passed locally with Python 3.
 
 ## Check the example
 
-From the repository root with Python 3.12 or later, preview the example without supplying credentials or private data.
+If you have permission to run the snapshot locally, use Python 3.12 or later from the repository root. This preview needs no credentials or private data.
 
 ```sh
 python3 scripts/ope.py setup-engine --request spec/fixtures/setup-engine-requests/accepted-stockout-risk-request.json --view forecast-card-preview

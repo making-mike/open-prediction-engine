@@ -1,0 +1,16 @@
+Open Prediction Engine licensing notice
+
+This public snapshot includes no open source license for the engine.
+The respective rights holders reserve all rights in their original work
+except as separately granted or provided by law. This notice grants no
+additional right to copy, modify, distribute or sell the engine.
+
+GitHub's Terms of Service apply to viewing and forking this repository
+on GitHub. Existing permissions remain in effect. Third-party material,
+data and services retain their own terms.
+
+Open Prediction Protocol, its SDK and the provider generator are
+separate projects available under the Apache License, Version 2.0.
+That license does not extend to Open Prediction Engine.
+
+https://github.com/making-mike/Open-Prediction-Protocol#license

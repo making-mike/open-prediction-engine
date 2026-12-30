@@ -4,6 +4,8 @@
 >
 > This guide covers the [engine code from 7 July 2026](https://github.com/making-mike/open-prediction-engine/tree/4b3921934b0556182c53394f1a8e61137e71f65e). Start with the [agent index](./llms.txt) or the [capability manifest](./ope.capabilities.json). The setup preview shows a plan before a probability exists. This revision fails the release check at static analysis.
 >
+> **Reuse.** The public engine snapshot comes with [no open source license](./LICENSE). For commercial integrations, the separate [OPP specification, SDK and provider generator](https://github.com/making-mike/Open-Prediction-Protocol#license) are available under Apache-2.0.
+>
 > To request a probability from a provider, see the separate [Open Prediction Protocol](https://github.com/making-mike/Open-Prediction-Protocol#first-request-for-ai-agents). To compare it with your baseline, use the [OpenPredictors forecast evaluation worksheet](https://github.com/making-mike/Open-Prediction-Protocol/blob/main/docs/forecast-evaluation.md).
 
 Open Prediction Engine (OPE) is a contract-first, agent-native forecasting engine for evidence-producing probabilistic forecasts.
